@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "19327711789",
+    "project_id": "apppersonascrud-ea25d",
+    "storage_bucket": "apppersonascrud-ea25d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:19327711789:android:7b093fc3271779c51696a4",
+        "android_client_info": {
+          "package_name": "com.example.personasfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzxrvjvhBzcr8SO5dx57e5j5HPrOqMX3U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
