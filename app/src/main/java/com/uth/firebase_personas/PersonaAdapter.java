@@ -47,7 +47,12 @@ public class PersonaAdapter extends RecyclerView.Adapter<PersonaAdapter.ViewHold
         Personas persona = listaPersonas.get(position);
         holder.tvNombre.setText(persona.getNombreCompleto());
         holder.tvCorreo.setText(persona.getCorreo());
-        holder.tvFecha.setText(persona.getFechanac());
+        
+        String fecha = persona.getFechanac();
+        if (fecha != null && fecha.length() == 8 && !fecha.contains("-")) {
+            fecha = fecha.substring(0, 4) + "-" + fecha.substring(4, 6) + "-" + fecha.substring(6, 8);
+        }
+        holder.tvFecha.setText(fecha);
 
         if (persona.getFoto() != null && !persona.getFoto().isEmpty()) {
             Bitmap bitmap = decodeImage(persona.getFoto());

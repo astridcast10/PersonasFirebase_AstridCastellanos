@@ -7,15 +7,27 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <!-- Retro Pastel Palette -->
-    <color name="bg_main">#F8E8EE</color>
-    <color name="bg_card">#FFF5F7</color>
-    <color name="btn_save">#D8BFD8</color>
-    <color name="btn_update">#E6E6FA</color>
-    <color name="btn_delete">#FFB6C1</color>
-    <color name="btn_clear">#F0E6EF</color>
-    <color name="text_primary">#4A3F4F</color>
-    <color name="text_secondary">#8B7B8B</color>
-    <color name="accent_pink">#FFB6C1</color>
-    <color name="border_purple">#D8BFD8</color>
+
+    <!-- Warm Palette: Red, Orange, Yellow -->
+    <color name="color_primary_red">#B71C1C</color>
+    <color name="color_primary_dark_red">#7F0000</color>
+    <color name="color_orange">#E65100</color>
+    <color name="color_yellow_accent">#FBC02D</color>
+    <color name="color_light_yellow">#FFF9C4</color>
+    <color name="color_background_warm">#FFFDE7</color>
+
+    <color name="text_on_warm_dark">#3E2723</color>
+    <color name="text_on_warm_light">#FFFFFF</color>
+
+    <!-- Mapping existing names to new palette for easier transition if used -->
+    <color name="bg_main">@color/color_background_warm</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="btn_save">@color/color_primary_red</color>
+    <color name="btn_update">@color/color_orange</color>
+    <color name="btn_delete">#D32F2F</color>
+    <color name="btn_clear">@color/color_yellow_accent</color>
+    <color name="text_primary">@color/text_on_warm_dark</color>
+    <color name="text_secondary">#5D4037</color>
+    <color name="accent_pink">@color/color_yellow_accent</color>
+    <color name="border_purple">@color/color_orange</color>
 </resources>

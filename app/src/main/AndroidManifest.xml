@@ -30,6 +30,9 @@
         <activity
             android:name="com.uth.firebase_personas.DetalleActivity"
             android:parentActivityName="com.uth.firebase_personas.MainActivity" />
+        <activity
+            android:name="com.uth.firebase_personas.AgregarActivity"
+            android:parentActivityName="com.uth.firebase_personas.MainActivity" />
     </application>
 
 </manifest>

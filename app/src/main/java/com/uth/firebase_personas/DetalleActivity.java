@@ -9,6 +9,8 @@ import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.provider.MediaStore;
+import android.text.Editable;
+import android.text.TextWatcher;
 import android.util.Base64;
 import android.widget.Button;
 import android.widget.EditText;
@@ -87,6 +89,23 @@ public class DetalleActivity extends AppCompatActivity {
         btnActualizar.setOnClickListener(v -> actualizarPersona());
         btnEliminar.setOnClickListener(v -> eliminarPersona());
         btnVolver.setOnClickListener(v -> finish());
+
+        etFechaNac.addTextChangedListener(new TextWatcher() {
+            private int prevLength = 0;
+            @Override
+            public void beforeTextChanged(CharSequence s, int start, int count, int after) {
+                prevLength = s.length();
+            }
+            @Override
+            public void onTextChanged(CharSequence s, int start, int before, int count) {}
+            @Override
+            public void afterTextChanged(Editable s) {
+                int length = s.length();
+                if ((prevLength < length) && (length == 4 || length == 7)) {
+                    s.append("-");
+                }
+            }
+        });
     }
 
     private void cargarDetalle() {

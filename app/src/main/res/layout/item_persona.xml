@@ -35,7 +35,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Nombre Completo"
-                android:textColor="#1D3557"
+                android:textColor="#B71C1C"
                 android:textSize="18sp"
                 android:textStyle="bold" />
 
@@ -44,7 +44,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="correo@ejemplo.com"
-                android:textColor="#457B9D"
+                android:textColor="#E65100"
                 android:textSize="14sp" />
 
             <TextView
@@ -52,7 +52,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="YYYY-MM-DD"
-                android:textColor="#90A4AE"
+                android:textColor="#BF360C"
                 android:textSize="12sp" />
 
         </LinearLayout>
@@ -63,7 +63,7 @@
             android:background="@drawable/bg_button_secondary"
             android:padding="8dp"
             android:text="Ver"
-            android:textColor="#4A6FA5"
+            android:textColor="#B71C1C"
             android:textSize="12sp" />
 
     </LinearLayout>
